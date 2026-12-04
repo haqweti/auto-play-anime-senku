@@ -6,6 +6,7 @@
 // @author       mikuro
 // @match        *://senku.one/*
 // @match        *://*.senku.one/*
+// @match *://russia.senku.one/*
 // @updateURL    https://raw.githubusercontent.com/haqweti/auto-play-anime-senku/refs/heads/main/Senku%20Ultimate%20Autoplay.user.js
 // @downloadURL  https://raw.githubusercontent.com/haqweti/auto-play-anime-senku/refs/heads/main/Senku%20Ultimate%20Autoplay.user.js
 // @grant        none
