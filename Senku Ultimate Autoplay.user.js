@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Senku Ultimate Autoplay
 // @namespace    http://tampermonkey.net/
-// @version      3.6.6
+// @version      3.6.7
 // @description  Автозапуск, нативный переход, очередь, авто-восстановление после обрыва сети и сна, пауза кнопкой и пробелом, панель в полноэкранном режиме
 // @author       mikuro
 // @match        *://senku.one/*
